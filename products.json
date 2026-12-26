@@ -48,5 +48,115 @@
     "colorsCount": "1 Colours",
     "price": "US$99",
     "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/accessories/image%2028-2.png?raw=true"
+  },
+  {
+    "id": "6",
+    "category": "Tops & T-Shirts",
+    "status": "Bestseller",
+    "title": "Nike Dri-FIT Miler",
+    "subtitle": "Men T",
+    "colorsCount": "3 Colours",
+    "price": "US$85",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/tops/im3.png?raw=true"
+  },
+  {
+    "id": "7",
+    "category": "Hoodies & Pullovers",
+    "status": "Bestseller",
+    "title": "Nike Therma",
+    "subtitle": "Men’s Pullover Training Hoodie",
+    "colorsCount": "3 Colours",
+    "price": "US$33.97",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/hoodies/im1.png?raw=true"
+  },
+  {
+    "id": "8",
+    "category": "Hoodies & Pullovers",
+    "status": "Bestseller",
+    "title": "Nike Sportswear Club",
+    "subtitle": "Subtitle",
+    "colorsCount": "2 Colours",
+    "price": "US$55",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/hoodies/im2.png?raw=true"
+  },
+  {
+    "id": "9",
+    "category": "Hoodies & Pullovers",
+    "status": "Bestseller",
+    "title": "Nike Sportwear Club Fleece",
+    "subtitle": "Men’s Pants ",
+    "colorsCount": "2 Colours",
+    "price": "US$33.97",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/hoodies/im4.png?raw=true"
+  },
+  {
+    "id": "10",
+    "category": "Hoodies & Pullovers",
+    "status": "",
+    "title": "Jordan Essentials",
+    "subtitle": "Men Fleece Pullover",
+    "colorsCount": "2 Colours",
+    "price": "US$60",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/hoodies/im5.png?raw=true"
+  },
+  {
+    "id": "11",
+    "category": "Hoodies & Pullovers",
+    "status": "",
+    "title": "Jordan Essentials",
+    "subtitle": "Men Fleece Pullover Hoodie",
+    "colorsCount": "2 Colours",
+    "price": "US$55",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/hoodies/im6.png?raw=true"
+  },
+  {
+    "id": "12",
+    "category": "Hoodies & Pullovers",
+    "status": "",
+    "title": "Jordan Essentials Statement",
+    "subtitle": "Subtitle",
+    "colorsCount": "2 Colours",
+    "price": "US$55",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/hoodies/im7.png?raw=true"
+  },
+  {
+    "id": "13",
+    "category": "Shoes",
+    "status": "Bestseller",
+    "title": "Nike Flex Experience Run 10",
+    "subtitle": "Women’s Road Running Shoes",
+    "colorsCount": "2 Colours",
+    "price": "US$22",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/shoes/im4.png?raw=true"
+  },
+  {
+    "id": "14",
+    "category": "Shoes",
+    "status": "Bestseller",
+    "title": "Nike Downshifter 11",
+    "subtitle": "Men’s Road Running Shoes (Extra Wide)",
+    "colorsCount": "2 Colours",
+    "price": "US$54.97",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/shoes/im3.png?raw=true"
+  },
+  {
+    "id": "15",
+    "category": "Shoes",
+    "status": "Bestseller",
+    "title": "Nike Legend Essential 2",
+    "subtitle": "Men’s Training Shoes",
+    "colorsCount": "2 Colours",
+    "price": "US$60",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/shoes/im1.png?raw=true"
+  },
+  {
+    "id": "16",
+    "category": "Shoes",
+    "status": "Unavailabe",
+    "title": "Nike Air Max Bella TR 4",
+    "subtitle": "Women’s Training Shoes",
+    "colorsCount": "2 Colours",
+    "price": "US$85",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/shoes/im2.png?raw=true"
   }
 ]
