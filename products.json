@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "category": "Accessories & Equipment",
+    "status": "Sold Out",
+    "title": "Nike Elite Pro",
+    "subtitle": "Basketball Backpack (32L)",
+    "colorsCount": "3 Colours",
+    "price": "US$85",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/accessories/image%2028-1.png?raw=true"
+  },
+  {
+    "id": "2",
+    "category": "Accessories & Equipment",
+    "status": "Sold Out",
+    "title": "Nike Heritage",
+    "subtitle": "Basketball Backpack (32L)",
+    "colorsCount": "4 Colours",
+    "price": "US$40.97",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/accessories/Screen%20Shot%202022-06-30%20at%203.05%202.png?raw=true"
+  },
+  {
+    "id": "3",
+    "category": "Accessories & Equipment",
+    "status": "Sold Out",
+    "title": "Air AA",
+    "subtitle": "Basketball Backpack (32L)",
+    "colorsCount": "5 Colours",
+    "price": "US$34",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/accessories/image%2028-4.png?raw=true"
+  },
+  {
+    "id": "4",
+    "category": "Accessories & Equipment",
+    "status": "Sold Out",
+    "title": "Simple",
+    "subtitle": "Basketball Backpack (32L)",
+    "colorsCount": "2 Colours",
+    "price": "US$31",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/accessories/image%2028.png?raw=true"
+  },
+  {
+    "id": "5",
+    "category": "Accessories & Equipment",
+    "status": "Sold Out",
+    "title": "Nike Back",
+    "subtitle": "Basketball Backpack (32L)",
+    "colorsCount": "1 Colours",
+    "price": "US$99",
+    "image": "https://github.com/SapeginPavel/pimp2026/blob/main/images/accessories/image%2028-2.png?raw=true"
+  }
+]
